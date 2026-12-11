@@ -1,0 +1,14 @@
+
+# StoryVerse AI - Security
+.env
+.env.*
+!.env.example
+*.wav
+*.mp3
+*.pth
+*.pt
+*.sqlite
+*.db
+data/saves/
+__pycache__/
+.venv/
